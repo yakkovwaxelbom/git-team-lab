@@ -1,0 +1,2 @@
+.git/index -> staging area
+.git/refs/heads/ -> מכיל בראנצים
